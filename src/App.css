@@ -844,3 +844,49 @@ font-size:14px;
 letter-spacing:1px;
 backdrop-filter:blur(5px);
 }
+/*RATINGS*/
+
+.stats{
+margin-top:50px;
+padding:40px 20px;
+background:#f8fafc;
+border-radius:12px;
+}
+
+.stats-title{
+text-align:center;
+margin-bottom:30px;
+color:#1e3a8a;
+font-size:28px;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.stat-card{
+background:white;
+padding:30px 20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+transition:all 0.3s ease;
+}
+
+.stat-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.stat-card h3{
+font-size:32px;
+color:#2563eb;
+margin-bottom:8px;
+}
+
+.stat-card p{
+color:#64748b;
+font-size:16px;
+}

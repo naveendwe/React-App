@@ -256,6 +256,37 @@ to experience nature, adventure, and relaxation together.
 </div>
 
 </section>
+{/* RATINGS */}
+<section className="stats">
+
+<h2 className="stats-title">Why Travelers Love Us</h2>
+
+<div className="stats-grid">
+
+<div className="stat-card">
+<h3>10000+</h3>
+<p>Reviews</p>
+</div>
+
+<div className="stat-card">
+<h3>80000+</h3>
+<p>Satisfied Travelers</p>
+</div>
+
+<div className="stat-card">
+<h3>50+</h3>
+<p>Destinations</p>
+</div>
+
+<div className="stat-card">
+<h3>9 Years+</h3>
+<p>Experience</p>
+</div>
+
+</div>
+
+</section>
+
 {/*TRIP PACKAGES */}
 
 <section className="packages">
